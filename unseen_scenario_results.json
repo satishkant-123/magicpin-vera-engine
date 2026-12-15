@@ -1,0 +1,409 @@
+{
+  "total_scenarios": 55,
+  "passed": 55,
+  "failed": 0,
+  "results": [
+    {
+      "scenario_id": "U01",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "research_digest"
+    },
+    {
+      "scenario_id": "U02",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "regulation_change"
+    },
+    {
+      "scenario_id": "U03",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "curious_ask_due"
+    },
+    {
+      "scenario_id": "U04",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "festival_upcoming"
+    },
+    {
+      "scenario_id": "U05",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "ipl_match_today"
+    },
+    {
+      "scenario_id": "U06",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "review_theme_emerged"
+    },
+    {
+      "scenario_id": "U07",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "seasonal_perf_dip"
+    },
+    {
+      "scenario_id": "U08",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "perf_spike"
+    },
+    {
+      "scenario_id": "U09",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "category_seasonal"
+    },
+    {
+      "scenario_id": "U10",
+      "group": "unseen_merchants_localities",
+      "passed": true,
+      "valid": true,
+      "errors": [],
+      "kind": "gbp_unverified"
+    },
+    {
+      "scenario_id": "U11",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U12",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U13",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U14",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U15",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U16",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U17",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U18",
+      "group": "injected_research_and_prices",
+      "passed": true,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U19",
+      "group": "contradictory_metrics",
+      "passed": true,
+      "tick_actions": 0,
+      "no_false_label": true
+    },
+    {
+      "scenario_id": "U20",
+      "group": "contradictory_metrics",
+      "passed": true,
+      "tick_actions": 0,
+      "no_false_label": true
+    },
+    {
+      "scenario_id": "U21",
+      "group": "contradictory_metrics",
+      "passed": true,
+      "tick_actions": 0,
+      "no_false_label": true
+    },
+    {
+      "scenario_id": "U22",
+      "group": "missing_optional_zero_metrics",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U23",
+      "group": "missing_optional_zero_metrics",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U24",
+      "group": "missing_optional_zero_metrics",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U25",
+      "group": "missing_optional_zero_metrics",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "scenario_id": "U26",
+      "group": "metric_version_update",
+      "passed": true,
+      "actions": 1
+    },
+    {
+      "scenario_id": "U27",
+      "group": "metric_version_update",
+      "passed": true,
+      "actions": 1
+    },
+    {
+      "scenario_id": "U28",
+      "group": "metric_version_update",
+      "passed": true,
+      "actions": 1
+    },
+    {
+      "scenario_id": "U29",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U30",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U31",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U32",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U33",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U34",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U35",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "expected": 1,
+      "got": 1
+    },
+    {
+      "scenario_id": "U36",
+      "group": "consent_and_expired_offer_gates",
+      "passed": true,
+      "body": "Neha, Eid is coming up in 19 days (15 May 2026) for Glam in GK, Delhi. Consider preparing a clear service-price offer like 'Haircut @ ₹99'. Want me to prepare a campaign outline you can review?"
+    },
+    {
+      "scenario_id": "U37",
+      "group": "unseen_trigger_kinds",
+      "passed": true,
+      "kind": "insurance_empanelment_live",
+      "expected": 1,
+      "got": 1
+    },
+    {
+      "scenario_id": "U38",
+      "group": "unseen_trigger_kinds",
+      "passed": true,
+      "kind": "parking_disruption_alert",
+      "expected": 1,
+      "got": 1
+    },
+    {
+      "scenario_id": "U39",
+      "group": "unseen_trigger_kinds",
+      "passed": true,
+      "kind": "weekend_pop_up_market",
+      "expected": 1,
+      "got": 1
+    },
+    {
+      "scenario_id": "U40",
+      "group": "unseen_trigger_kinds",
+      "passed": true,
+      "kind": "mystery_empty_trigger",
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U41",
+      "group": "unseen_trigger_kinds",
+      "passed": true,
+      "kind": "mystery_placeholder_trigger",
+      "expected": 0,
+      "got": 0
+    },
+    {
+      "scenario_id": "U42",
+      "group": "competing_triggers_ranking",
+      "passed": true,
+      "winner": "trg_U42_high",
+      "expected_kind": "supply_alert"
+    },
+    {
+      "scenario_id": "U43",
+      "group": "competing_triggers_ranking",
+      "passed": true,
+      "winner": "trg_U43_high",
+      "expected_kind": "active_planning_intent"
+    },
+    {
+      "scenario_id": "U44",
+      "group": "competing_triggers_ranking",
+      "passed": true,
+      "winner": "trg_U44_high",
+      "expected_kind": "regulation_change"
+    },
+    {
+      "scenario_id": "U45",
+      "group": "competing_triggers_ranking",
+      "passed": true,
+      "winner": "trg_U45_high",
+      "expected_kind": "perf_dip"
+    },
+    {
+      "scenario_id": "U46",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Yes, do it.",
+      "action": "send",
+      "body": "Dr. Sen, here is the ready draft for Metro Dental (prepared for review, not yet published):\n\"Visit Metro Dental this wee"
+    },
+    {
+      "scenario_id": "U47",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Haan kar do.",
+      "action": "send",
+      "body": "Dr. Sen, here is the ready draft for Metro Dental (prepared for review, not yet published):\n\"Visit Metro Dental this wee"
+    },
+    {
+      "scenario_id": "U48",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Not today.",
+      "action": "wait",
+      "body": ""
+    },
+    {
+      "scenario_id": "U49",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "How much will it cost?",
+      "action": "send",
+      "body": "Currently active: Dental Cleaning @ ₹299. Would you like to proceed with that?"
+    },
+    {
+      "scenario_id": "U50",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "I already have an offer running.",
+      "action": "send",
+      "body": "That's great — instead of adding a new discount, we can spotlight your existing offer (like 'Dental Cleaning @ ₹299') on"
+    },
+    {
+      "scenario_id": "U51",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Can you show me a draft?",
+      "action": "send",
+      "body": "Dr. Sen, here is the ready draft for Metro Dental (prepared for review, not yet published):\n\"Visit Metro Dental this wee"
+    },
+    {
+      "scenario_id": "U52",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Why are my views decreasing?",
+      "action": "send",
+      "body": "Looking at your snapshot (1,650 views (30d); 7d views -18%; CTR 2.1% vs 3.0% category avg): Fresh GBP posts and review r"
+    },
+    {
+      "scenario_id": "U53",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Stop sending me messages.",
+      "action": "end",
+      "body": ""
+    },
+    {
+      "scenario_id": "U54",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "Yes, but only after Sunday.",
+      "action": "wait",
+      "body": ""
+    },
+    {
+      "scenario_id": "U55",
+      "group": "conversation_intelligence",
+      "passed": true,
+      "message": "I am interested in a different service.",
+      "action": "send",
+      "body": "Got it — which specific service would you like to focus on instead (currently active: Dental Cleaning @ ₹299)? Reply wit"
+    }
+  ]
+}

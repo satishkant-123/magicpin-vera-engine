@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: magicpin-vera-engine
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /v1/healthz
+    autoDeploy: true
+    envVars:
+      - key: VERA_MODEL_NAME
+        value: deterministic-context-engine-v1
+      - key: VERA_ENABLE_LLM
+        value: "false"
+      - key: VERA_MAX_TICK_ACTIONS
+        value: "20"
+      - key: VERA_MAX_UNANSWERED_NUDGES
+        value: "3"
+      - key: VERA_WHATSAPP_SESSION_HOURS
+        value: "24"
+      - key: VERA_TEAM_NAME
+        value: Vera Growth Engine
+      - key: VERA_TEAM_MEMBERS
+        value: Satish Kant
+      - key: VERA_CONTACT_EMAIL
+        value: satish.kant.ug23@nsut.ac.in
+      - key: VERA_SUBMITTED_AT
+        value: "2026-12-15T07:21:39Z"
